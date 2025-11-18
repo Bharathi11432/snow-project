@@ -1,0 +1,31 @@
+.link {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 14px;
+  font-weight: 600;
+  position: relative;
+  transition: all 0.3s ease;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #ff8a00, #e52e71);
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.link:hover::after {
+  width: 100%;
+}
+
+.link:hover {
+  color: #ffe57f;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
